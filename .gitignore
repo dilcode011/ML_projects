@@ -1,0 +1,14 @@
+# Ignore data files
+data/laptop_data.csv
+
+# Ignore model artifacts (pickle files)
+df.pkl
+pipe.pkl
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment (if you use one)
+venv/
+.env
